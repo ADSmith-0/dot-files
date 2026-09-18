@@ -125,6 +125,8 @@ source $ZSH/oh-my-zsh.sh
 # alias zshconfig="mate ~/.zshrc"
 # alias ohmyzsh="mate ~/.oh-my-zsh"
 
+export EDITOR='nvim'
+
 eval "$(nvs env --source)"
 
 export NVM_DIR="$HOME/.nvm"
